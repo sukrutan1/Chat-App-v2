@@ -5,6 +5,7 @@ import {
   signup,
   logout,
   profileSettings,
+  checkAuth,
 } from "../controllers/controllers.js";
 import { protectedRoute } from "../middleware/auth.middleware.js";
 
@@ -15,5 +16,6 @@ router.post("/login", login);
 router.post("/signup", signup);
 router.post("/logout", logout);
 router.put("/settings", protectedRoute, profileSettings);
+router.get("/check", protectedRoute, checkAuth);
 
 export default router;
