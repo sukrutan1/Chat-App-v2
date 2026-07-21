@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=1200&auto=format&fit=crop" alt="Chat App Banner" width="100%" style="border-radius: 12px; max-height: 300px; object-fit: cover;" />
+  <img src="./banner.png" alt="Chat App Banner" width="100%" style="border-radius: 12px; max-height: 300px; object-fit: cover;" />
 
   # 💬 Real-Time Chat Application
 
